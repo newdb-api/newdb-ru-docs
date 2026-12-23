@@ -1,0 +1,23 @@
+/* Цвета и шрифты NewDB (как на newdb.ru); системный шрифт — без загрузки веб-шрифтов. */
+:root {
+  --md-primary-fg-color: #2457d6;
+  --md-primary-fg-color--light: #4b77e0;
+  --md-primary-fg-color--dark: #1947bd;
+  --md-accent-fg-color: #1947bd;
+  --md-text-font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --md-code-font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #3d6ae0;
+  --md-accent-fg-color: #7aa0ff;
+  --md-default-bg-color: #0f172a;
+}
+.md-typeset h1 { font-weight: 800; letter-spacing: -0.01em; color: var(--md-default-fg-color); }
+.md-typeset table:not([class]) { font-size: .78rem; }
+.md-typeset table:not([class]) th { background: var(--md-default-fg-color--lightest); }
+.md-banner { background: #0f172a; }
+.md-banner a { color: #93b4ff; }
+/* Карточки на главной */
+.md-typeset .grid.cards > ul > li { border-radius: .6rem; }
+.md-typeset .grid.cards > ul > li:hover { border-color: var(--md-primary-fg-color); box-shadow: 0 6px 20px rgba(36,87,214,.12); }
+.hero-cta { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0 1.5rem; }

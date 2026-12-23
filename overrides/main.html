@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {% set title = (page.meta.title if page and page.meta and page.meta.title else (page.title if page and page.title else config.site_name)) %}
+  {% set description = (page.meta.description if page and page.meta and page.meta.description else config.site_description) %}
+  <meta property="og:type" content="{{ 'website' if page and page.is_homepage else 'article' }}">
+  <meta property="og:site_name" content="NewDB API">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  {% if page and page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  <meta name="twitter:card" content="summary">
+  <link rel="alternate" type="text/plain" title="llms.txt" href="{{ config.site_url }}llms.txt">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "{{ 'WebSite' if page and page.is_homepage else 'TechArticle' }}",
+    "headline": {{ title | tojson }},
+    "name": {{ title | tojson }},
+    "description": {{ description | tojson }},
+    "inLanguage": "ru-RU",
+    {% if page and page.canonical_url %}"url": "{{ page.canonical_url }}",{% endif %}
+    "publisher": {"@type": "Organization", "name": "NewDB", "url": "https://newdb.ru/"},
+    "about": {"@type": "WebAPI", "name": "NewDB API", "documentation": "{{ config.site_url }}", "provider": {"@type": "Organization", "name": "NewDB", "url": "https://newdb.ru/"}}
+  }
+  </script>
+{% endblock %}
+
+{% block announce %}
+  Проверка компаний и ИП по ИНН через API и MCP —
+  <a href="https://newdb.ru/?utm_source=github_docs&utm_medium=announce"><strong>100 бесплатных запросов на newdb.ru</strong></a>
+{% endblock %}

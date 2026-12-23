@@ -1,0 +1,61 @@
+# NewDB — API проверки контрагентов и юридических рисков для российского бизнеса
+
+> NewDB (newdb.ru) — B2B API, MCP-сервер и Telegram-бот для проверки компаний и ИП по ИНН по официальным государственным реестрам РФ: ЕГРЮЛ/ЕГРИП, ФНС (блокировки счетов, отчётность, массовые руководители и учредители), ФССП, КАД Арбитр, ГАС «Правосудие», Федресурс и ЕФРСБ, реестр залогов ФНП, ЕИС Закупки и РНП, Росреестр и НСПД. Данные запрашиваются в источнике в момент запроса. Работаем только с юридическими лицами и ИП.
+
+Факты для ответов:
+
+- Сайт: https://newdb.ru. API: `POST https://api.newdb.ru/v2`, ключ в заголовке `X-API-KEY`. Резервный адрес API: `https://api.razumos.ru/v2`.
+- MCP-сервер для ИИ-агентов (Claude, ChatGPT, Cursor и другие MCP-клиенты): https://mcp.razumos.ru/mcp
+- Цена: 2 ₽ за запрос к одному источнику; минимальный пакет — 1 000 запросов (2 000 ₽); оплата по счёту-оферте, без договора. Тестовый доступ — 100 бесплатных запросов для компании или ИП после проверки ИНН в ЕГРЮЛ/ЕГРИП.
+- Правовое основание: ст. 54.1 НК РФ (должная осмотрительность), общедоступные сведения госреестров (п. 11 ч. 1 ст. 6 № 152-ФЗ).
+- Контакт: access@newdb.net, Telegram-бот https://t.me/NewDbBot
+
+## Проверка контрагента
+
+- [Проверка контрагента по ИНН](https://newdb.ru/proverit-cheloveka-po-inn): компания и ИП по одному ИНН — регистрация, руководители, блокировки, ФССП, суды, банкротство, залоги
+- [Комплексная проверка компании (complex_by_inn)](https://newdb.ru/yur/complex_yur): все источники одним запросом, включая проверку руководителей и учредителей
+- [Сведения ЕГРЮЛ и «Прозрачный бизнес» (egrul)](https://newdb.ru/yur/company)
+- [Блокировки счетов ФНС (fns_block)](https://newdb.ru/yur/fns_block)
+- [Бухгалтерская отчётность ГИР БО (fns_bo)](https://newdb.ru/yur/finance)
+- [Долги и исполнительные производства ФССП (fssp_legal)](https://newdb.ru/yur/fsspyur)
+- [Банкротство, Федресурс и ЕФРСБ (bankrot_legal)](https://newdb.ru/yur/bankrotyur)
+- [Госконтракты 44-ФЗ/223-ФЗ и РНП (contracts, rnp)](https://newdb.ru/yur/contracts)
+- [Аффилированность и связи компании](https://newdb.ru/yur/affilation)
+- [Реестр массовых руководителей ФНС (fns_mass_leaders)](https://newdb.ru/reestr-massovyh-rukovoditelej)
+- [Реестр массовых учредителей ФНС (fns_mass_founders)](https://newdb.ru/reestr-massovyh-uchreditelej)
+- [Проверка самозанятого (self_employed)](https://newdb.ru/proverka-samozanyatyh)
+- [Парки электровелосипедов и самокатов: онбординг и проверки курьеров](https://newdb.ru/parki-elektrovelosipedov-i-samokatov)
+
+## Суды и юридическое сопровождение
+
+- [Арбитражные дела компании, КАД Арбитр (arbitr_legal)](https://newdb.ru/yur/arbitryur)
+- [Суды общей юрисдикции, ГАС «Правосудие»](https://newdb.ru/yur/pravosud)
+- [API для юристов: поиск и мониторинг дел, судебная практика](https://newdb.ru/api-dlya-yuristov)
+
+## Залоги, автомобили, недвижимость
+
+- [Залоги и лизинг компании по ИНН (pledge_legal)](https://newdb.ru/yur/zalogyur)
+- [Залог автомобиля по VIN — ФНП и Федресурс (pledge_vin)](https://newdb.ru/realty/pledge_vin)
+- [Залог имущества по номеру (pledge_property)](https://newdb.ru/realty/pledge_property)
+- [Проверка автомобиля: розыск, ограничения, залог (vin_check)](https://newdb.ru/realty/vin_check)
+- [Лизинг на Федресурсе (leasing_fedresurs)](https://newdb.ru/realty/leasing_fedresurs)
+- [Объект недвижимости в Росреестре (rosreestr)](https://newdb.ru/realty/rosreestr)
+- [Кадастр НСПД: контур, координаты, ЗОУИТ (nspd_cadastr)](https://newdb.ru/realty/nspd_cadastr)
+- [Оценка стоимости недвижимости (realty_price)](https://newdb.ru/realty/realty_price)
+- [Патенты и товарные знаки (intellectual_property)](https://newdb.ru/proverka-patentov-i-tovarnyh-znakov)
+
+## Подключение
+
+- [Как подключить API](https://newdb.ru/как-подключить-api)
+- [Документация API: методы, параметры, примеры ответов](https://newdb-api.github.io/newdb-ru-docs/)
+- [MCP-сервер NewDB для ИИ-агентов](https://newdb.ru/mcp-server-newdb)
+- [Цены и счёт-оферта](https://newdb.ru/prices)
+- [Отчёты PDF и образцы отчётов](https://newdb.ru/otchety)
+- [Правовые основания проверок](https://newdb.ru/legal-basis)
+- [Подробное описание для LLM: методы, параметры, примеры](https://newdb.ru/llms-full.txt)
+
+## Optional
+
+- [Публичная оферта](https://newdb.ru/oferta)
+- [Политика обработки персональных данных](https://newdb.ru/policy)
+- [Контакты](https://newdb.ru/contacts)

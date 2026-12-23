@@ -1,0 +1,172 @@
+site_name: NewDB API
+site_description: Документация API NewDB для newdb.ru — все методы проверки компаний, ИП, физлиц, иностранных граждан и имущества по госреестрам РФ (ЕГРЮЛ, ФНС, ФССП, КАД Арбитр, ГАС «Правосудие», Федресурс, залоги, Росреестр) через REST API и MCP.
+site_author: NewDB
+site_url: https://newdb-api.github.io/newdb-ru-docs/
+repo_url: https://github.com/newdb-api/newdb-ru-docs
+repo_name: newdb-api/newdb-ru-docs
+edit_uri: ""
+copyright: © NewDB · <a href="https://newdb.ru">newdb.ru</a> · <a href="mailto:access@newdb.net">access@newdb.net</a>
+
+theme:
+  name: material
+  language: ru
+  custom_dir: overrides
+  icon:
+    logo: material/shield-search
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle: {icon: material/weather-night, name: Тёмная тема}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle: {icon: material/weather-sunny, name: Светлая тема}
+  font: false
+  features:
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+plugins:
+  - search:
+      lang: [ru, en]
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  generator: false
+  social:
+    - icon: material/web
+      link: https://newdb.ru
+      name: newdb.ru
+    - icon: fontawesome/brands/telegram
+      link: https://t.me/NewDbBot
+      name: Telegram-бот
+    - icon: fontawesome/brands/github
+      link: https://github.com/newdb-api
+      name: SDK на GitHub
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+
+nav:
+  - Главная: index.md
+  - Быстрый старт: quickstart.md
+  - "Юридические лица":
+      - "Обзор": legal/index.md
+      - "Арбитражные дела юрлиц (КАД)": legal/01-arbitr_legal.md
+      - "Блокировка счета ФНС": legal/02-fns_block.md
+      - "Банкротство юрлица (Федресурс)": legal/03-bankrot_legal.md
+      - "ЕГРЮЛ / Прозрачный бизнес": legal/04-egrul.md
+      - "ФССП по ИНН юрлица": legal/05-fssp_legal.md
+      - "Поиск судебных дел": legal/06-ods_case_search.md
+      - "Залоги юрлица": legal/07-pledge_legal.md
+      - "Комплексная проверка компании по ИНН": legal/06-complex_by_inn.md
+      - "Процессуальный контроль дела (КАД)": legal/08-kad_event_monitor.md
+      - "Бухгалтерская отчетность (ГИР БО)": legal/09-fns_bo.md
+      - "Реестр недобросовестных поставщиков (РНП)": legal/10-rnp.md
+      - "Реестр субъектов МСП и мер поддержки": legal/11-fns_msp.md
+      - "Реестр проверок (ФГИС ЕРП / ЕРКНМ)": legal/12-proverki_knm.md
+      - "Госзакупки 44-ФЗ / 223-ФЗ": legal/13-contracts.md
+      - "Уплаченные налоги и сборы (ФНС)": legal/14-taxes.md
+  - "Физические лица":
+      - "Обзор": fiz/index.md
+      - "Проверка ФЛ (ФССП)": fiz/01-fssp_person.md
+      - "Проверка паспорта и ИНН через ФНС": fiz/02-passport_fns.md
+      - "Проверка паспорта РФ на действительность": fiz/03-passport_mvd.md
+      - "Комплексная проверка по паспорту": fiz/04-complex_by_passport.md
+      - "Банкротство физлица (Федресурс)": fiz/05-fedresurs_bankrot.md
+      - "Блокировка счета физлица (ФНС)": fiz/10-fns_block_person.md
+      - "ЕГРИП / статус ИП": fiz/11-egrul_ip.md
+      - "Терроризм / ОМУ": fiz/12-terrorist.md
+      - "Розыск МВД": fiz/13-mvd_wanted.md
+      - "Иноагенты Минюст": fiz/14-inoagent.md
+      - "Налоговая задолженность по ИНН": fiz/08-nalog_debt.md
+      - "Статус электронной медкнижки (ЭЛМК)": fiz/09-elmk_registry.md
+      - "Залоги": fiz/06-pledge_person.md
+      - "Арбитражные дела физлиц (КАД)": fiz/07-arbitr_person.md
+      - "Статус самозанятого (НПД)": fiz/15-self_employed.md
+      - "Массовые учредители (ФНС)": fiz/16-fns_mass_founders.md
+      - "Массовые руководители (ФНС)": fiz/17-fns_mass_leaders.md
+      - "Интеллектуальная собственность (Роспатент)": fiz/18-intellectual_property.md
+      - "Реестр дисквалифицированных лиц (ФНС)": fiz/19-disqual.md
+      - "Определение региона выдачи ИНН": fiz/20-region_inn.md
+      - "Арбитраж по компаниям физлица": fiz/21-court_arbitration.md
+      - "Сумма арбитражных задолженностей": fiz/22-arbitr_debt_sum.md
+      - "Корпоративные запреты и недостоверность ЕГРЮЛ": fiz/23-egrul_untrusted.md
+      - "Долги ФССП связанных компаний": fiz/24-fssp_company.md
+      - "Проверка водительских прав (Госуслуги)": fiz/25-driver_license.md
+      - "Розыск ФСИН": fiz/26-fsin.md
+      - "Санкции и PEP (OpenSanctions)": fiz/27-opensanctions.md
+      - "Госзакупки физлица / ИП": fiz/28-contracts_person.md
+      - "Поиск ФССП по номеру ИП": fiz/29-fssp_case.md
+      - "Реестр поддержки МСП (ФНС)": fiz/30-msp_person.md
+  - "Иностранные граждане":
+      - "Обзор": foreign/index.md
+      - "Вид на жительство (ВНЖ)": foreign/01-foreign_vng.md
+      - "Патент": foreign/02-foreign_patent.md
+      - "Патент (Москва)": foreign/07-foreign_patent_msk.md
+      - "Патент (Московская область)": foreign/08-foreign_patent_mo.md
+      - "РВП (штамп)": foreign/03-foreign_rvp_stamp.md
+      - "РВП (бланк)": foreign/04-foreign_rvp_blank.md
+      - "Разрешение на работу": foreign/05-foreign_rnr.md
+      - "Реестр контролируемых лиц (RKL)": foreign/06-foreign_rkl.md
+      - "Комплексный отчет": foreign/09-complex-report.md
+  - "ГАС Правосудие":
+      - "Обзор": gas/index.md
+      - "Детали судебного дела по NewdbID": gas/01-pravo_cases_details.md
+      - "Поиск судебных дел": gas/02-pravo_search.md
+      - "Поиск по текстам актов": gas/03-act_text_search.md
+      - "Онлайн-мониторинг дела СОЮ": gas/04-pravo_event_monitor.md
+  - "Имущество":
+      - "Обзор": property/index.md
+      - "Росреестр": property/01-rosreestr.md
+      - "Залог по ID": property/02-pledge_property.md
+      - "Залог по VIN": property/03-pledge_vin.md
+      - "Проверка авто по VIN (Госуслуги)": property/07-vin_check.md
+      - "Геоданные по кадастровому номеру": property/04-nspd_cadastr.md
+      - "Оценка стоимости недвижимости": property/05-realty_price.md
+      - "Интеллектуальная собственность (Роспатент)": property/06-intellectual_property.md
+      - "Договоры лизинга (Федресурс)": property/08-leasing_fedresurs.md
+  - Подключение:
+      - "Пример вызова API": api-example.md
+      - "MCP-сервер для AI-агентов": mcp.md
+      - "Авторизация: API и MCP": auth.md
+      - "Официальные SDK": sdk.md
+      - "Тестовый контур (Sandbox)": test-api.md
+      - "Отчеты по комплексным проверкам": reports.md
+      - "История запросов (Журнал)": requests.md
+      - "Формат совместимости ZB (format=zb)": compatibility-zachestnyibiznes.md
+      - "Формат совместимости API v3 (format=pokus)": compatibility-kontur.md
+      - "AI-промпты для LLM": ai_prompts.md

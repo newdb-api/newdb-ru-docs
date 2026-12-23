@@ -103,8 +103,7 @@ curl -X GET "https://api.newdb.ru/v2/run?method=egrul&inn=7707083893&token=YOUR_
         "Должн": "Президент, Председатель Правления",
         "ИННФЛ": "770400000000"
       }
-    ],
-    "urlCard": "https://newdb.ru/card/7707083893"
+    ]
   }
 }
 ```
@@ -135,8 +134,7 @@ curl -X GET "https://api.newdb.ru/v2/run?method=egrul_ip&inn=771234567890&token=
     "ДатаОГРН": "2020-05-15",
     "Адрес": "Г. МОСКВА",
     "КодОКВЭД": "62.01",
-    "НаимОКВЭД": "Разработка компьютерного программного обеспечения",
-    "urlCard": "https://newdb.ru/card/771234567890"
+    "НаимОКВЭД": "Разработка компьютерного программного обеспечения"
   }
 }
 ```
@@ -389,8 +387,7 @@ curl -X GET "https://api.newdb.ru/v2/run?method=complex_by_inn&inn=7707083893&to
     "БлокировкаСчетов": {
       "total": 0,
       "blocked": false
-    },
-    "urlCard": "https://newdb.ru/card/7707083893"
+    }
   }
 }
 ```

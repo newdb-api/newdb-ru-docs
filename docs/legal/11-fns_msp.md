@@ -90,7 +90,7 @@ curl -X POST "https://api.newdb.ru/v2" \
 
 ```json
 {
-  "requestId": "96172f61-0d87-49f4-948a-ceb57feee4f8",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "state": "complete",
   "results": {
     "msp": {

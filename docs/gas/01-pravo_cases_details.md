@@ -75,7 +75,7 @@ X-API-KEY: YOUR_TOKEN
     "country": "ru",
     "method": "pravo_cases_details"
   },
-  "requestId": "a5972f88-2926-4179-b69d-43c123faa912"
+  "requestId": "00000000-0000-4000-9000-000000000001"
 }
 ```
 
@@ -90,7 +90,7 @@ X-API-KEY: YOUR_TOKEN
     "country": "ru",
     "method": "pravo_cases_details"
   },
-  "requestId": "a5972f88-2926-4179-b69d-43c123faa912",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "datecreated": "2026-04-16 22:42:00",
   "state": "complete",
   "balance": 9577,
@@ -98,7 +98,7 @@ X-API-KEY: YOUR_TOKEN
   "is_repeat": false,
   "results": {
     "pravo_cases_details": {
-      "taskId": "9e46bcc1-31ac-4181-8c03-85ebe69e3321",
+      "taskId": "00000000-0000-4000-9000-000000000002",
       "dateupdated": "2026-04-16 22:42:04",
       "result": {
         "status": 200,

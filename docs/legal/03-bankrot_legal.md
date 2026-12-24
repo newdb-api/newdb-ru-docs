@@ -64,7 +64,7 @@ X-API-KEY: YOUR_TOKEN
     "country": "ru",
     "method": "bankrot_legal"
   },
-  "requestId": "a5962f99-2916-4779-b52d-43c123faa822"
+  "requestId": "00000000-0000-4000-9000-000000000001"
 }
 ```
 
@@ -77,7 +77,7 @@ X-API-KEY: YOUR_TOKEN
     "country": "ru",
     "method": "bankrot_legal"
   },
-  "requestId": "a5962f99-2916-4779-b52d-43c123faa822",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "datecreated": "2026-03-21 23:23:12",
   "state": "complete",
   "balance": 9687,
@@ -92,22 +92,22 @@ X-API-KEY: YOUR_TOKEN
             "bankruptcy": [
               {
                 "case_number": "А21-11927/2025",
-                "case_url": "https://fedresurs.ru/legalcases/7fbe07fa-5a5c-4f1c-92d4-b79e5eaf259c",
+                "case_url": "https://fedresurs.ru/legalcases/00000000-0000-4000-9000-000000000002",
                 "status": "Конкурсное производство",
                 "messages": [
                   {
                     "message_info": "22080695 от 21.03.2026",
-                    "url": "https://fedresurs.ru/bankruptmessages/c5b36afc-ede4-45dd-8b37-54f053327255",
+                    "url": "https://fedresurs.ru/bankruptmessages/00000000-0000-4000-9000-000000000003",
                     "type": "Сообщение о судебном акте"
                   },
                   {
                     "message_info": "22010926 от 16.03.2026",
-                    "url": "https://fedresurs.ru/bankruptmessages/5081cc01-0016-403d-9dc0-b6c51fad05da",
+                    "url": "https://fedresurs.ru/bankruptmessages/00000000-0000-4000-9000-000000000004",
                     "type": "Сообщение о результатах проведения собрания кредиторов"
                   },
                   {
                     "message_info": "22005113 от 16.03.2026",
-                    "url": "https://fedresurs.ru/bankruptmessages/403f7fc0-a72b-4233-b8e7-7cab05bd82e9",
+                    "url": "https://fedresurs.ru/bankruptmessages/00000000-0000-4000-9000-000000000005",
                     "type": "Сообщение о наличии или об отсутствии признаков преднамеренного или фиктивного банкротства"
                   }
                 ]
@@ -122,7 +122,7 @@ X-API-KEY: YOUR_TOKEN
               "activity": "Деятельность по управлению финансово-промышленными группами",
               "address": "236006, КАЛИНИНГРАДСКАЯ ОБЛАСТЬ, Г. КАЛИНИНГРАД, УЛ. ЯЛТИНСКАЯ, Д. 134",
               "status": "В отношении юридического лица в деле о несостоятельности (банкротстве) введено наблюдение",
-              "details_url": "https://fedresurs.ru/companies/6ba277d4-899f-4ee9-a19f-3e443e2b879a"
+              "details_url": "https://fedresurs.ru/companies/00000000-0000-4000-9000-000000000006"
             },
             "encumbrances": [],
             "publications": [
@@ -130,25 +130,25 @@ X-API-KEY: YOUR_TOKEN
                 "category": "О лице",
                 "number_date": "22080695 от 21.03.2026",
                 "title": "Сообщение о судебном акте. о признании должника банкротом и открытии конкурсного производства",
-                "url": "https://fedresurs.ru/bankruptmessages/c5b36afc-ede4-45dd-8b37-54f053327255"
+                "url": "https://fedresurs.ru/bankruptmessages/00000000-0000-4000-9000-000000000003"
               },
               {
                 "category": "О лице",
                 "number_date": "22010926 от 16.03.2026",
                 "title": "Сообщение о результатах проведения собрания кредиторов",
-                "url": "https://fedresurs.ru/bankruptmessages/5081cc01-0016-403d-9dc0-b6c51fad05da"
+                "url": "https://fedresurs.ru/bankruptmessages/00000000-0000-4000-9000-000000000004"
               },
               {
                 "category": "О лице",
                 "number_date": "22005113 от 16.03.2026",
                 "title": "Сообщение о наличии или об отсутствии признаков преднамеренного или фиктивного банкротства",
-                "url": "https://fedresurs.ru/bankruptmessages/403f7fc0-a72b-4233-b8e7-7cab05bd82e9"
+                "url": "https://fedresurs.ru/bankruptmessages/00000000-0000-4000-9000-000000000005"
               }
             ]
           }
         ]
       },
-      "taskId": "2232ad0e-5156-4fe8-b610-91c545c2d907",
+      "taskId": "00000000-0000-4000-9000-000000000007",
       "dateupdated": "2026-03-21 23:23:38"
     }
   }

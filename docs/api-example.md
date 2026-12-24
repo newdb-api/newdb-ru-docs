@@ -56,14 +56,14 @@ curl --get 'https://api.newdb.ru/v2/run' \
   --data-urlencode 'lastname=Сидоров' \
   --data-urlencode 'country=ru' \
   --data-urlencode 'token=<your_token>' \
-  --data-urlencode 'requestId=b4c61a6b-34cc-430e-bbeb-a6518014bca4'
+  --data-urlencode 'requestId=00000000-0000-4000-9000-000000000001'
 ```
 
 **Успешный ответ (пример)**
 
 ```json
 {
-  "requestId": "b4c61a6b-34cc-430e-bbeb-a6518014bca4",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "state": "complete",
   "results": {
     "passport_mvd": {
@@ -84,7 +84,7 @@ curl --get 'https://api.newdb.ru/v2/run' \
 
 ```json
 {
-  "requestId": "b4c61a6b-34cc-430e-bbeb-a6518014bca4",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "state": "timeout",
   "error": "Task execution timeout"
 }
@@ -111,7 +111,7 @@ curl -X POST 'https://api.newdb.ru/v2' \
       "lastname": "Сидоров",
       "country": "ru"
     },
-    "requestId": "b4c61a6b-34cc-430e-bbeb-a6518014bca4"
+    "requestId": "00000000-0000-4000-9000-000000000001"
   }'
 ```
 
@@ -127,7 +127,7 @@ curl -X POST 'https://api.newdb.ru/v2' \
     "lastname": "Сидоров",
     "country": "ru"
   },
-  "requestId": "b4c61a6b-34cc-430e-bbeb-a6518014bca4"
+  "requestId": "00000000-0000-4000-9000-000000000001"
 }
 ```
 
@@ -142,7 +142,7 @@ POST https://api.newdb.ru/v2
 Или получить результат через отдельный GET-метод по `requestId`:
 
 ```http
-GET https://api.newdb.ru/v2/data?requestId=b4c61a6b-34cc-430e-bbeb-a6518014bca4&token=<your_token>
+GET https://api.newdb.ru/v2/data?requestId=00000000-0000-4000-9000-000000000001&token=<your_token>
 ```
 
 Где:
@@ -153,7 +153,7 @@ GET https://api.newdb.ru/v2/data?requestId=b4c61a6b-34cc-430e-bbeb-a6518014bca4&
 
 ```bash
 curl --get 'https://api.newdb.ru/v2/data' \
-  --data-urlencode 'requestId=b4c61a6b-34cc-430e-bbeb-a6518014bca4' \
+  --data-urlencode 'requestId=00000000-0000-4000-9000-000000000001' \
   --data-urlencode 'token=<your_token>'
 ```
 
@@ -170,7 +170,7 @@ curl --get 'https://api.newdb.ru/v2/data' \
     "country": "ru",
     "newdb_qid": "EL4VILiX9MW7MygB"
   },
-  "requestId": "b4c61a6b-34cc-430e-bbeb-a6518014bca4",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "datecreated": "2026-01-13 22:02:33",
   "state": "complete",
   "balance": 9884,
@@ -178,7 +178,7 @@ curl --get 'https://api.newdb.ru/v2/data' \
   "is_repeat": false,
   "results": {
     "passport_mvd": {
-      "taskId": "f7bb40dd-703c-40c6-8c9b-2a0d4306f90b",
+      "taskId": "00000000-0000-4000-9000-000000000002",
       "dateupdated": "2026-01-13 22:03:19",
       "result": {
         "status": 200,
@@ -228,7 +228,7 @@ curl -X POST 'https://api.newdb.ru/v2' \
       "lastname": "Сидоров",
       "country": "ru"
     },
-    "requestId": "b4c61a6b-34cc-430e-bbeb-a6518014bca4",
+    "requestId": "00000000-0000-4000-9000-000000000001",
     "webhook": "https://example.com/newdb/webhook"
   }'
 ```
@@ -245,7 +245,7 @@ curl -X POST 'https://api.newdb.ru/v2' \
     "lastname": "Сидоров",
     "country": "ru"
   },
-  "requestId": "b4c61a6b-34cc-430e-bbeb-a6518014bca4",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "webhook": "https://example.com/newdb/webhook"
 }
 ```

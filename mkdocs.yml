@@ -56,7 +56,7 @@ extra:
       link: https://newdb.ru
       name: newdb.ru
     - icon: fontawesome/brands/telegram
-      link: https://t.me/NewDbBot
+      link: https://t.me/newdb_support_bot
       name: Telegram-бот
     - icon: fontawesome/brands/github
       link: https://github.com/newdb-api

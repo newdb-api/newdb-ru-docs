@@ -81,7 +81,7 @@ X-API-KEY: YOUR_TOKEN
     "limit": 10,
     "offset": 0
   },
-  "requestId": "a5962f88-2916-5779-b59d-43c023faa913"
+  "requestId": "00000000-0000-4000-9000-000000000001"
 }
 ```
 
@@ -121,7 +121,7 @@ X-API-KEY: YOUR_TOKEN
     "offset": 0,
     "newdb_qid": "ELwLIIfhofu3MygC"
   },
-  "requestId": "a5962f88-2916-5779-b59d-43c023faa913",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "datecreated": "2026-01-02 18:51:49",
   "state": "complete",
   "balance": 9891,
@@ -152,7 +152,7 @@ X-API-KEY: YOUR_TOKEN
               {
                 "date": "06.12.2023",
                 "case_number": "А40-283685/2023",
-                "case_url": "https://kad.arbitr.ru/Card/e55e8888-fd43-486b-b9ee-50b64f3dddbd",
+                "case_url": "https://kad.arbitr.ru/Card/00000000-0000-4000-9000-000000000002",
                 "court": "АС города Москвы | Петров П. П.",
                 "plaintiff": "Филиал № 10 ОСФР по Москве и МО",
                 "respondent": "ООО \"АПЕКС КОНСАЛТ\"",
@@ -174,7 +174,7 @@ X-API-KEY: YOUR_TOKEN
                   "card_pdf_analysis": {
                     "pdf_link": "https://kad.arbitr.ru/Kad/PdfDocument/example.pdf"
                   },
-                  "source_url": "https://kad.arbitr.ru/Card/e55e8888-fd43-486b-b9ee-50b64f3dddbd",
+                  "source_url": "https://kad.arbitr.ru/Card/00000000-0000-4000-9000-000000000002",
                   "index": 0
                 }
               }
@@ -196,14 +196,14 @@ X-API-KEY: YOUR_TOKEN
                 "card_pdf_analysis": {
                   "pdf_link": "https://kad.arbitr.ru/Kad/PdfDocument/example.pdf"
                 },
-                "source_url": "https://kad.arbitr.ru/Card/e55e8888-fd43-486b-b9ee-50b64f3dddbd",
+                "source_url": "https://kad.arbitr.ru/Card/00000000-0000-4000-9000-000000000002",
                 "index": 0
               }
             ]
           }
         ]
       },
-      "taskId": "40e2b318-0375-4b4e-a0ab-7e4d3e9a238d",
+      "taskId": "00000000-0000-4000-9000-000000000003",
       "dateupdated": "2026-01-02 18:52:30"
     }
   }

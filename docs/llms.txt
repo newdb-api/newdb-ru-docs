@@ -8,7 +8,7 @@
 - MCP-сервер для ИИ-агентов (Claude, ChatGPT, Cursor и другие MCP-клиенты): https://mcp.razumos.ru/mcp
 - Цена: 2 ₽ за запрос к одному источнику; минимальный пакет — 1 000 запросов (2 000 ₽); оплата по счёту-оферте, без договора. Тестовый доступ — 100 бесплатных запросов для компании или ИП после проверки ИНН в ЕГРЮЛ/ЕГРИП.
 - Правовое основание: ст. 54.1 НК РФ (должная осмотрительность), общедоступные сведения госреестров (п. 11 ч. 1 ст. 6 № 152-ФЗ).
-- Контакт: access@newdb.net, Telegram-бот https://t.me/NewDbBot
+- Контакт: access@newdb.net, Telegram-бот https://t.me/newdb_support_bot
 
 ## Проверка контрагента
 
@@ -23,6 +23,7 @@
 - [Аффилированность и связи компании](https://newdb.ru/yur/affilation)
 - [Реестр массовых руководителей ФНС (fns_mass_leaders)](https://newdb.ru/reestr-massovyh-rukovoditelej)
 - [Реестр массовых учредителей ФНС (fns_mass_founders)](https://newdb.ru/reestr-massovyh-uchreditelej)
+- [Номинальный директор и учредитель: признаки и цепочка проверки по ИНН](https://newdb.ru/proverka-nominalnogo-direktora)
 - [Проверка самозанятого (self_employed)](https://newdb.ru/proverka-samozanyatyh)
 - [Парки электровелосипедов и самокатов: онбординг и проверки курьеров](https://newdb.ru/parki-elektrovelosipedov-i-samokatov)
 

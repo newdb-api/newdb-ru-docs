@@ -27,4 +27,4 @@ curl -X POST https://api.newdb.ru/v2 \
 
 Содержимое генерируется из основной документации NewDB; правки вносятся в исходник, а не сюда.
 
-Контакт: access@newdb.net · Telegram [@NewDbBot](https://t.me/NewDbBot)
+Контакт: access@newdb.net · Telegram [@newdb_support_bot](https://t.me/newdb_support_bot)

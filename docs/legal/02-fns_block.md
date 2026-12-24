@@ -66,7 +66,7 @@ X-API-KEY: YOUR_TOKEN
     "method": "fns_block"
   },
   "webhook": "https://your.host/webhook",
-  "requestId": "81863f18-2326-4779-b59d-45c011faa898"
+  "requestId": "00000000-0000-4000-9000-000000000001"
 }
 ```
 
@@ -81,7 +81,7 @@ X-API-KEY: YOUR_TOKEN
     "newdb_qid": "EKoiIMCdvITJMygD"
   },
   "webhook": "https://your.host/webhook",
-  "requestId": "81863f18-2326-4779-b59d-45c011faa898",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "datecreated": "2026-02-24 19:50:17",
   "state": "complete",
   "balance": 9776,
@@ -89,7 +89,7 @@ X-API-KEY: YOUR_TOKEN
   "is_repeat": false,
   "results": {
     "fns_block": {
-      "taskId": "733fc952-80f4-4c64-8574-2d05537f6755",
+      "taskId": "00000000-0000-4000-9000-000000000002",
       "dateupdated": "2026-02-24 19:50:42",
       "result": {
         "status": 200,

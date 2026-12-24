@@ -66,10 +66,35 @@ X-API-KEY: <your_token>
 - `doctype` — тип документа, значение `patent`.
 - `firstname`, `lastname`, `secondname` — ФИО заявителя.
 - `doc_seria`, `doc_number` — серия и номер документа патента.
-- `id_doc_seria`, `id_doc_number` — серия и номер документа, удостоверяющего личность.
+- `id_doc_seria` — серия документа, удостоверяющего личность. Необязательное поле: если серии нет, не передавайте его.
+- `id_doc_number` — номер документа, удостоверяющего личность.
 - `blank_seria`, `blank_number` — серия и номер бланка.
 - `dob` — дата рождения в формате `YYYY-MM-DD`.
 - `country` — страна запроса (`ru`).
+
+## Паспорт без серии
+
+У некоторых паспортов, например у граждан Таджикистана, нет серии. В этом случае не передавайте `id_doc_seria` или передайте пустую строку, а номер паспорта укажите в `id_doc_number`.
+
+Не подставляйте в `id_doc_seria` номер паспорта или `0`: серия участвует в поиске, и патент не будет найден.
+
+```json
+{
+  "params": {
+    "method": "foreign_patent",
+    "doctype": "patent",
+    "firstname": "Иван",
+    "lastname": "Иванов",
+    "dob": "1990-01-01",
+    "doc_seria": "77",
+    "doc_number": "2400000000",
+    "blank_seria": "ПР",
+    "blank_number": "1234567",
+    "id_doc_number": "400000000",
+    "country": "ru"
+  }
+}
+```
 
 ## Пример запроса
 ```json
@@ -151,7 +176,8 @@ X-API-KEY: <your_token>
   "intent": "Проверка патента иностранного гражданина",
   "endpoint": "POST https://api.newdb.ru/v2",
   "required_headers": ["X-API-KEY"],
-  "required_fields": ["method", "doctype", "firstname", "lastname", "secondname", "id_doc_seria", "id_doc_number", "blank_seria", "blank_number", "dob", "country", "requestId"],
+  "required_fields": ["method", "doctype", "doc_seria", "doc_number", "blank_seria", "blank_number", "id_doc_number"],
+  "optional_fields": ["firstname", "lastname", "secondname", "dob", "id_doc_seria", "country", "requestId"],
   "returns": ["state", "results.foreign_patent.result.status", "results.foreign_patent.result.data"]
 }
 ```

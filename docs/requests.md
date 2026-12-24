@@ -67,7 +67,7 @@ curl -X GET 'https://api.newdb.ru/v2/requests?page=1&limit=20' \
   "limit": 20,
   "data": [
     {
-      "requestId": "40ee40ad-8011-4987-9ec7-0103df269c06",
+      "requestId": "00000000-0000-4000-9000-000000000001",
       "method": "fssp_person",
       "state": "complete",
       "datecreated": "2026-09-15 09:05:16",
@@ -80,7 +80,7 @@ curl -X GET 'https://api.newdb.ru/v2/requests?page=1&limit=20' \
       }
     },
     {
-      "requestId": "8f12a34b-56cd-78ef-90ab-1234567890cd",
+      "requestId": "00000000-0000-4000-9000-000000000002",
       "method": "complex_by_passport",
       "state": "complete",
       "datecreated": "2026-09-15 08:42:10",
@@ -127,7 +127,7 @@ curl -X GET 'https://api.newdb.ru/flcheck/data/list?api_key=<your_token>&page=1&
   "currentPage": 1,
   "data": [
     {
-      "id": "40ee40ad-8011-4987-9ec7-0103df269c06",
+      "id": "00000000-0000-4000-9000-000000000001",
       "status": "Готово",
       "ФИО": "Иванов Иван Иванович",
       "birthdate": "1985-05-15",
@@ -158,10 +158,10 @@ curl -X GET 'https://api.newdb.ru/test/v2/requests'
 
 1. **В формате NEWDB:**
    ```bash
-   curl -X GET 'https://api.newdb.ru/v2/data?requestId=40ee40ad-8011-4987-9ec7-0103df269c06' \
+   curl -X GET 'https://api.newdb.ru/v2/data?requestId=00000000-0000-4000-9000-000000000001' \
      -H 'X-API-KEY: <your_token>'
    ```
 2. **В формате ZB (отчет по заявке):**
    ```bash
-   curl -X GET 'https://api.newdb.ru/flcheck/data/report?fl_request_id=40ee40ad-8011-4987-9ec7-0103df269c06&api_key=<your_token>'
+   curl -X GET 'https://api.newdb.ru/flcheck/data/report?fl_request_id=00000000-0000-4000-9000-000000000001&api_key=<your_token>'
    ```

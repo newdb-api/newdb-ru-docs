@@ -73,7 +73,7 @@ X-API-KEY: YOUR_TOKEN
     "method": "fssp_legal"
   },
   "webhook": "https://your.host/webhook",
-  "requestId": "5fe0f4ff-a60a-4bca-8767-70006a3b4ec4"
+  "requestId": "00000000-0000-4000-9000-000000000001"
 }
 ```
 
@@ -87,14 +87,14 @@ X-API-KEY: YOUR_TOKEN
     "method": "fssp_legal"
   },
   "webhook": "https://your.host/webhook",
-  "requestId": "5fe0f4ff-a60a-4bca-8767-70006a3b4ec4",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "datecreated": "2026-03-21 15:34:01",
   "state": "complete",
   "tasks": 1,
   "is_repeat": false,
   "results": {
     "fssp_legal": {
-      "taskId": "4b39f3ef-2b13-4b84-9d81-0b55c9f89e83",
+      "taskId": "00000000-0000-4000-9000-000000000002",
       "dateupdated": "2026-03-21 15:34:02",
       "result": {
         "status": 200,

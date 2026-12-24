@@ -82,7 +82,7 @@ X-API-KEY: <your_token>
     "country": "ru",
     "ai_check": true
   },
-  "requestId": "f83a0011-8022-4091-8abc-000000000001"
+  "requestId": "00000000-0000-4000-9000-000000000001"
 }
 ```
 
@@ -99,7 +99,7 @@ X-API-KEY: <your_token>
     "ai_check": true,
     "newdb_qid": "EP0iIP63yfbLMygA"
   },
-  "requestId": "f83a0011-8022-4091-8abc-000000000001",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "datecreated": "2026-08-27 11:34:20",
   "state": "complete",
   "balance": 9800,
@@ -118,7 +118,7 @@ X-API-KEY: <your_token>
             "snapshot": {
               "case_number": "А40-298016/2025",
               "status": "АС города Москвы",
-              "source_url": "https://kad.arbitr.ru/Card/df653c0c-c72e-4f0c-833b-3c3cb21314be",
+              "source_url": "https://kad.arbitr.ru/Card/00000000-0000-4000-9000-000000000002",
               "latest_act": {
                 "date": "04.06.2026",
                 "type": "Определение",

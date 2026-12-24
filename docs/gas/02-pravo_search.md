@@ -101,7 +101,7 @@ X-API-KEY: <your_token>
     "page": 2,
     "page_size": 20
   },
-  "requestId": "b2b13d26-1c10-4e35-a60e-7f38c73064bc"
+  "requestId": "00000000-0000-4000-9000-000000000001"
 }
 ```
 
@@ -151,7 +151,7 @@ X-API-KEY: YOUR_TOKEN
     "page": 1,
     "page_size": 20
   },
-  "requestId": "a3962f18-3919-5473-b51d-44c133faa911"
+  "requestId": "00000000-0000-4000-9000-000000000002"
 }
 ```
 

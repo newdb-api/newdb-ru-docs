@@ -66,7 +66,7 @@ X-API-KEY: YOUR_TOKEN
     "method": "egrul"
   },
   "webhook": "https://your.host/webhook",
-  "requestId": "81863f88-3316-5779-b69d-45c011faa898"
+  "requestId": "00000000-0000-4000-9000-000000000001"
 }
 ```
 
@@ -80,7 +80,7 @@ X-API-KEY: YOUR_TOKEN
     "method": "egrul"
   },
   "webhook": "https://your.host/webhook",
-  "requestId": "81863f88-3316-5779-b69d-45c011faa898",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "datecreated": "2026-03-14 23:04:55",
   "state": "complete",
   "balance": 9792,
@@ -88,7 +88,7 @@ X-API-KEY: YOUR_TOKEN
   "is_repeat": false,
   "results": {
     "egrul": {
-      "taskId": "4474b111-00cb-416a-98e6-3c7008eed9e5",
+      "taskId": "00000000-0000-4000-9000-000000000002",
       "dateupdated": "2026-03-14 23:05:09",
       "result": {
         "status": 200,

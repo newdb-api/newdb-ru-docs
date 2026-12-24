@@ -64,14 +64,14 @@ curl -X POST https://api.newdb.ru/test/v2 \
 **Пример ответа:**
 ```json
 {
-  "requestId": "550e8400-e29b-41d4-a716-446655440000",
+  "requestId": "00000000-0000-4000-9000-000000000001",
   "state": "complete",
   "method": "passport_mvd",
   "datecreated": "2026-09-08 22:00:00",
   "cost": 1,
   "balance": 999999,
   "tasks": 1,
-  "taskId": "7b8c0e12-4f3b-4b67-9c1f-2e5a7d9b8c10",
+  "taskId": "00000000-0000-4000-9000-000000000002",
   "is_repeat": false,
   "is_test": true,
   "params": {
@@ -84,7 +84,7 @@ curl -X POST https://api.newdb.ru/test/v2 \
   },
   "results": {
     "passport_mvd": {
-      "taskId": "7b8c0e12-4f3b-4b67-9c1f-2e5a7d9b8c10",
+      "taskId": "00000000-0000-4000-9000-000000000002",
       "dateupdated": "2026-09-08 22:00:00",
       "result": {
         "status": 200,

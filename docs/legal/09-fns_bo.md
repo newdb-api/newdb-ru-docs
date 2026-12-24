@@ -81,14 +81,14 @@ X-API-KEY: YOUR_TOKEN
 
 ```json
 {
-  "taskId": "7a080c71-ac6e-4805-9dae-c05109089daf",
+  "taskId": "00000000-0000-4000-9000-000000000001",
   "requestId": "00000000-0000-4000-8000-000000000001",
   "method": "fns_bo",
   "status": "success",
   "dateupdated": "2026-09-11 13:42:15",
   "results": {
     "fns_bo": {
-      "taskId": "7a080c71-ac6e-4805-9dae-c05109089daf",
+      "taskId": "00000000-0000-4000-9000-000000000001",
       "dateupdated": "2026-09-11 13:42:15",
       "result": {
         "status": 200,

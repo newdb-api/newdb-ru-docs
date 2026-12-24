@@ -14,7 +14,7 @@ MCP-сервер NewDB подключает AI-агентов (**Claude Code**, 
 
 ## Авторизация
 
-MCP-сервер принимает **токен NewDB** — тот же, что и API: `Authorization: Bearer <токен NewDB>`. Токен выдаётся в личном кабинете [newdb.ru/miniapp](https://newdb.ru/miniapp) (резерв [api.razumos.ru/miniapp](https://api.razumos.ru/miniapp)) или командой `/auth` в боте [@NewDbBot](https://t.me/NewDbBot). Проверки списываются с баланса NewDB по обычным тарифам API.
+MCP-сервер принимает **токен NewDB** — тот же, что и API: `Authorization: Bearer <токен NewDB>`. Токен выдаётся в личном кабинете [newdb.ru/miniapp](https://newdb.ru/miniapp) (резерв [api.razumos.ru/miniapp](https://api.razumos.ru/miniapp)) или командой `/auth` в боте [@newdb_support_bot](https://t.me/newdb_support_bot). Проверки списываются с баланса NewDB по обычным тарифам API.
 
 По желанию вместо токена можно выпустить отдельный ключ MCP `ndmcp_…` в кабинете [razumos.ru/mcp/cabinet](https://razumos.ru/mcp/cabinet): его можно отозвать, не меняя токен API. Подробно — в разделе [Авторизация: API и MCP](auth.md).
 

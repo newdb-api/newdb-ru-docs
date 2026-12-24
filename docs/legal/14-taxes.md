@@ -43,13 +43,13 @@ curl -X POST "https://api.newdb.ru/v2" \
 
 ```json
 {
-  "taskId": "70e08fad-b94c-4c0e-833e-6acb2f132140",
+  "taskId": "00000000-0000-4000-9000-000000000001",
   "requestId": "00000000-0000-4000-a000-000066000001",
   "method": "taxes",
   "status": "success",
   "results": {
     "taxes": {
-      "taskId": "70e08fad-b94c-4c0e-833e-6acb2f132140",
+      "taskId": "00000000-0000-4000-9000-000000000001",
       "result": {
         "status": 200,
         "found": true,

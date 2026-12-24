@@ -31,13 +31,13 @@ description: "Как авторизоваться в API и MCP-сервере N
 | Документация | [newdb.ru/docs](https://newdb-api.github.io/newdb-ru-docs/) | [api.razumos.ru/docs](https://api.razumos.ru/docs/) |
 | Кабинет MCP | [razumos.ru/mcp/cabinet](https://razumos.ru/mcp/cabinet) | — |
 | Оферта | [newdb.ru/oferta](https://newdb.ru/oferta) | [razumos.ru/oferta](https://razumos.ru/oferta) |
-| Бот | [t.me/NewDbBot](https://t.me/NewDbBot) | — |
+| Бот | [t.me/newdb_support_bot](https://t.me/newdb_support_bot) | — |
 
 ---
 
 ## API: токен
 
-**Получить.** Войдите по e-mail в личный кабинет ([основной](https://newdb.ru/miniapp), [резервный](https://api.razumos.ru/miniapp)) или отправьте `/auth` боту [@NewDbBot](https://t.me/NewDbBot) — токен придёт на почту. Тестовые запросы выдаются организациям и ИП после проверки реквизитов.
+**Получить.** Войдите по e-mail в личный кабинет ([основной](https://newdb.ru/miniapp), [резервный](https://api.razumos.ru/miniapp)) или отправьте `/auth` боту [@newdb_support_bot](https://t.me/newdb_support_bot) — токен придёт на почту. Тестовые запросы выдаются организациям и ИП после проверки реквизитов.
 
 **Передать.** В заголовке `X-API-KEY` (рекомендуется) или параметром `token`:
 

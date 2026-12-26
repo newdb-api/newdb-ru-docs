@@ -10,6 +10,13 @@
 - Правовое основание: ст. 54.1 НК РФ (должная осмотрительность), общедоступные сведения госреестров (п. 11 ч. 1 ст. 6 № 152-ФЗ).
 - Контакт: access@newdb.net, Telegram-бот https://t.me/newdb_support_bot
 
+## Решения по задачам
+
+- [Все сценарии проверки](https://newdb.ru/resheniya)
+- [Контрагент перед сделкой: аванс и отсрочка](https://newdb.ru/resheniya/kontragent-pered-sdelkoy)
+- [Судебные риски компании и мониторинг дел](https://newdb.ru/resheniya/sudebnye-riski-kompanii)
+- [Лизинг и автокредит: автомобиль и компания-заёмщик](https://newdb.ru/resheniya/lizing-i-avtokredit)
+
 ## Проверка контрагента
 
 - [Проверка контрагента по ИНН](https://newdb.ru/proverit-cheloveka-po-inn): компания и ИП по одному ИНН — регистрация, руководители, блокировки, ФССП, суды, банкротство, залоги
@@ -26,6 +33,24 @@
 - [Номинальный директор и учредитель: признаки и цепочка проверки по ИНН](https://newdb.ru/proverka-nominalnogo-direktora)
 - [Проверка самозанятого (self_employed)](https://newdb.ru/proverka-samozanyatyh)
 - [Парки электровелосипедов и самокатов: онбординг и проверки курьеров](https://newdb.ru/parki-elektrovelosipedov-i-samokatov)
+
+## Проверка физических лиц для бизнеса
+
+Кандидаты и сотрудники, заёмщики, арендаторы, водители, исполнители, директора и учредители. Доступ — только организациям и ИП: при оформлении счёта-оферты нужно согласие с разделом 5 оферты и оплата счёта, в котором включены проверки физлиц (или письменный договор). Законное основание для проверки обеспечивает заказчик. Проверки в личных целях не предоставляются.
+
+- [Комплексная проверка человека по паспорту (complex_by_passport)](https://newdb-api.github.io/newdb-ru-docs/fiz/04-complex_by_passport/)
+- [Действительность паспорта, МВД (passport_mvd)](https://newdb-api.github.io/newdb-ru-docs/fiz/03-passport_mvd/)
+- [ИНН по паспортным данным, ФНС (passport_fns)](https://newdb-api.github.io/newdb-ru-docs/fiz/02-passport_fns/)
+- [Долги и исполнительные производства человека, ФССП (fssp_person)](https://newdb-api.github.io/newdb-ru-docs/fiz/01-fssp_person/)
+- [Банкротство гражданина, Федресурс (bankrot_person)](https://newdb-api.github.io/newdb-ru-docs/fiz/05-fedresurs_bankrot/)
+- [Арбитражные дела человека или ИП (arbitr_person)](https://newdb-api.github.io/newdb-ru-docs/fiz/07-arbitr_person/)
+- [Залоги движимого имущества человека, ФНП (pledge_person)](https://newdb-api.github.io/newdb-ru-docs/fiz/06-pledge_person/)
+- [Перечень Росфинмониторинга (terrorist)](https://newdb-api.github.io/newdb-ru-docs/fiz/12-terrorist/)
+- [Сведения ЕГРИП об ИП (egrul_ip)](https://newdb-api.github.io/newdb-ru-docs/fiz/11-egrul_ip/)
+- [Иностранный гражданин: реестр контролируемых лиц МВД (rkl)](https://newdb-api.github.io/newdb-ru-docs/foreign/06-foreign_rkl/)
+- [Иностранный гражданин: трудовой патент (foreign_patent)](https://newdb-api.github.io/newdb-ru-docs/foreign/02-foreign_patent/)
+- [Все методы проверки физических лиц](https://newdb-api.github.io/newdb-ru-docs/fiz/)
+- [Условия: раздел 5 публичной оферты](https://newdb.ru/oferta)
 
 ## Суды и юридическое сопровождение
 
@@ -50,6 +75,7 @@
 - [Как подключить API](https://newdb.ru/как-подключить-api)
 - [Документация API: методы, параметры, примеры ответов](https://newdb-api.github.io/newdb-ru-docs/)
 - [MCP-сервер NewDB для ИИ-агентов](https://newdb.ru/mcp-server-newdb)
+- [Журнал: разборы законов, реестров и практики проверки контрагентов](https://newdb.ru/zhurnal/)
 - [Цены и счёт-оферта](https://newdb.ru/prices)
 - [Отчёты PDF и образцы отчётов](https://newdb.ru/otchety)
 - [Правовые основания проверок](https://newdb.ru/legal-basis)
